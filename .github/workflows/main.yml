@@ -1,0 +1,20 @@
+name: "Build and Deploy"
+
+on:
+  workflow_dispatch:
+  
+permissions:
+  contents: read
+  id-token: write
+
+jobs:
+  sample:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Run
+        run:
+          echo "Hello, World!"
+          echo "This is a sample GitHub Actions workflow."
+          echo "You can customize this workflow to fit your deployment needs."
